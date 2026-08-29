@@ -1,0 +1,28 @@
+{
+    "name": "bladewindui/navigation",
+    "description": "BladewindUI navigation bundle - installs Breadcrumbs, Sidebar, Stepper, Tab, Dropmenu, Pagination, and Theme Switcher",
+    "keywords": [
+        "laravel",
+        "blade",
+        "tailwindcss",
+        "bladewindui",
+        "navigation"
+    ],
+    "license": "MIT",
+    "type": "metapackage",
+    "authors": [
+        {
+            "name": "Michael K. Ocansey",
+            "email": "mike@bladewindui.com"
+        }
+    ],
+    "require": {
+        "bladewindui/breadcrumbs": "^4.5",
+        "bladewindui/sidebar": "^4.5",
+        "bladewindui/stepper": "^4.5",
+        "bladewindui/tab": "^4.5",
+        "bladewindui/dropmenu": "^4.5",
+        "bladewindui/pagination": "^4.5",
+        "bladewindui/theme-switcher": "^4.5"
+    }
+}
